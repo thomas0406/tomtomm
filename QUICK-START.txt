@@ -1,0 +1,187 @@
+# 🚀 QUICK START - AKSES DIARY DARI HP
+
+## ⚡ 3 Langkah Cepat (5 menit)
+
+### 1. Install Python
+```
+https://www.python.org/downloads/
+✅ Check "Add Python to PATH"
+```
+
+### 2. Jalankan Server
+```
+Buka folder: d:\DIARY WEB
+Double-click: START-SERVER.bat
+```
+
+### 3. Akses dari HP
+```
+1. Hubungkan ke WiFi yang sama
+2. Buka browser
+3. Ketik: http://[IP_ANDA]:8000
+```
+
+---
+
+## 🔍 Cari IP Address (Windows)
+
+```powershell
+ipconfig
+```
+Cari IPv4 Address di WiFi adapter → Contoh: `192.168.1.105`
+
+---
+
+## 📱 URL untuk HP
+
+```
+http://192.168.1.105:8000
+http://localhost:8000 (dari PC yang running server)
+```
+
+---
+
+## 🎯 Di Website
+
+**Landing Page → Pilih:**
+- ⚙️ **Admin** = Edit entries (password protected)
+- 👁️ **Public** = Baca entries (open untuk semua)
+
+---
+
+## 🔐 Login Admin
+
+- **Default Password**: `admin123`
+- **Ubah di**: `diary-admin.html` line ~997
+
+---
+
+## 📸 Fitur
+
+✅ Admin panel (create/edit/delete)
+✅ Upload 2 gambar per entry
+✅ Public viewer (read-only)
+✅ Zoom foto (click image)
+✅ Audio player
+✅ Export/Import backup
+✅ Responsive 100% mobile
+✅ No backend needed
+✅ Fully private (localStorage)
+
+---
+
+## ⚙️ Customization
+
+**Port 8000 → Ubah ke port lain:**
+Edit `START-SERVER.bat`:
+```batch
+python -m http.server 9000
+```
+
+---
+
+## 🆘 Jika Error
+
+| Problem | Solution |
+|---------|----------|
+| Python not found | Reinstall Python + check PATH |
+| Can't connect HP | Cek WiFi same, cek IP, ping PC |
+| Gambar tidak load | Refresh browser, cek file size |
+| Password salah | Default: admin123 |
+| Data hilang | Restore dari Export backup |
+
+---
+
+## 💾 Backup
+
+```
+Admin Panel → Tools
+├── Export (download backup)
+└── Import (restore backup)
+```
+
+---
+
+## 📁 File Structure
+
+```
+d:\DIARY WEB/
+├── index.html              ← Landing
+├── diary-admin.html        ← Admin panel
+├── diary-public.html       ← Public viewer
+├── START-SERVER.bat        ← Jalankan ini!
+├── Start-Server.ps1        ← PowerShell alt
+└── [MD files untuk docs]
+```
+
+---
+
+## 🎨 Edit Warna
+
+Ubah di HTML files (dalam `<style>` tag):
+```css
+:root {
+  --accent: #00e5ff;    ← Warna utama (cyan blue)
+  --accent2: #ff00d0;   ← Warna secondary (pink)
+  --text: #e6f7ff;      ← Text color
+}
+```
+
+---
+
+## 🧪 Test Checklist
+
+- [ ] Server running
+- [ ] Koneksi dari HP OK
+- [ ] Landing page muncul
+- [ ] Admin login works
+- [ ] Create entry works
+- [ ] Upload 2 gambar works
+- [ ] Public viewer shows entries
+- [ ] Zoom foto works
+- [ ] Responsive mobile OK
+
+---
+
+## 📞 Quick Help
+
+| Question | Answer |
+|----------|--------|
+| Berapa pengunjung sekaligus? | Unlimited (each device has own storage) |
+| Bisa offline? | Ya, setelah load pertama (cached) |
+| Data aman? | Ya, localStorage (privacy internal device) |
+| Bisa sync data? | Manual dengan Export/Import |
+| Perlu domain? | Tidak, bisa IP address lokal |
+| SQLite database? | Tidak, pure HTML+JS+localStorage |
+
+---
+
+## 🚀 Next Level (Optional)
+
+**Deploy ke Internet (GitHub Pages):**
+```
+1. Create GitHub account
+2. Upload folder ke repo
+3. Enable GitHub Pages
+4. Share: https://username.github.io/diary-web
+5. Akses dari mana saja (bukan cuma WiFi)
+```
+
+---
+
+## 📝 Notes
+
+- ✅ Fully responsive mobile-first design
+- ✅ No vendor lock-in (pure HTML/CSS/JS)
+- ✅ No tracking, no analytics
+- ✅ Completely private (all data local)
+- ✅ Max 5MB image per file
+- ✅2 images per entry supported
+- ✅ Works offline after first load
+- ✅ No database setup needed
+
+---
+
+**🎉 Ready to share your diary! Enjoy! 📖✨**
+
+Ver 2.1 | Feb 2026
